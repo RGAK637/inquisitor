@@ -1,0 +1,21 @@
+{
+  "name": "inquisitor",
+  "version": "0.1.0",
+  "description": "Own every line before someone asks you to defend it. Inquisitor cross-examines your codebase—across Python, JS/TS, and Jupyter notebooks—moving from high-level architecture down to exact files, cells, and line numbers.",
+  "author": {
+    "name": "Aravindha Krushnan",
+    "url": "https://github.com/RGAK637"
+  },
+  "homepage": "https://github.com/RGAK637/inquisitor",
+  "repository": "https://github.com/RGAK637/inquisitor",
+  "license": "MIT",
+  "keywords": [
+    "codebase",
+    "verification",
+    "cross-examination",
+    "interview-prep",
+    "jupyter",
+    "skill"
+  ]
+}
+

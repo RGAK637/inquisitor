@@ -1,0 +1,16 @@
+{
+  "name": "inquisitor",
+  "description": "Own every line before someone asks you to defend it. Cross-examines your codebase from architecture down to exact files, cells, and line numbers.",
+  "owner": {
+    "name": "Aravindha Krushnan",
+    "url": "https://github.com/RGAK637"
+  },
+  "plugins": [
+    {
+      "name": "inquisitor",
+      "source": "./",
+      "description": "Cross-examine your own codebase—from system architecture down to exact files, notebook cells, and line numbers."
+    }
+  ]
+}
+
